@@ -249,8 +249,22 @@ Maintainability (`maint-v3-policy`, 5% of the overall score): **83.32** / 100; c
 | Active time | **7 h 14 min 12 s** |
 | Elapsed time | 11 h 40 min 11 s |
 | Goal status | Complete (agent-recorded) |
+| Agent tool calls | 214 |
 
 Active time is Pi's cumulative goal counter, 26,052.273 seconds. It is recorded separately from elapsed time and does not measure model inference time.
+
+### Tool usage
+
+| Tool | Requests | Recorded failures | Unknown outcomes |
+|---|---:|---:|---:|
+| `bash` | 81 | 8 | 0 |
+| `edit` | 51 | 2 | 0 |
+| `goal_complete` | 1 | 0 | 0 |
+| `read` | 64 | 0 | 0 |
+| `write` | 17 | 0 | 0 |
+| **Total** | **214** | **10** | **0** |
+
+Each archived Pi session `toolCall` counts as one request under its recorded tool name, including retries. Results are matched by `toolCallId` and checked for the same tool name; only `toolResult.isError: true` counts as a recorded failure. Missing or unparseable results are unknown, not assumed successful or failed. These are tool-level outcomes, not model API errors or evaluation test results.
 
 ## Token usage and cost
 
