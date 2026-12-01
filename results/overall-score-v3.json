@@ -1,12 +1,12 @@
 {
   "calibration_sha256": "84217d891f20c9de3ab7ae54a84c47a7d0b3e5ac4d65afc22d51a486f3565088",
-  "derivation_sha256": "70e78dfea7a19799084fb72559c0d27f3e972228f05608ec69369991abc591b7",
+  "derivation_sha256": "4224bf01c0aa65c42a032b233c73eeeea899928562ceb9de9d5da4d0065e71fe",
   "previous_revision": "2026-10-04-r2",
   "revision": "2026-10-04-r3",
   "rule": "core-overall-v3-zero-fill",
   "schema_version": 1,
-  "scorer_sha256": "145cd6e047391ee24b24a4bd81da74a183e77b1f7fd25bbdf636c4c90bd96c13",
-  "source_sha256": "2ee35638b63406e8c4e47f40cc95eb5714ea8d5c8de59a699fd968ddc1546815",
+  "scorer_sha256": "4bf8f405bef419b36224b3c24ea522d0a0e57f853d891c7b3717fdf23feac07d",
+  "source_sha256": "6a435e7a693d28b390debac72cad1a9bbd7cb12c70e4a031f8e2af2494b827b2",
   "submissions": {
     "core-deepseek-v4-flash-0731": {
       "previous_score": {
