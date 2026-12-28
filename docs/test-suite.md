@@ -15,7 +15,7 @@ BenchFS combines dedicated checks, upstream filesystem suites, and application t
 | Applications | Task completion, correct data, and behavior after reopening | Category average |
 | SDK smoke | Build and basic checks | Unscored |
 
-Applicable counts, pass rates, and scores come from each implementation's actual test records; see the [profile results](../README.md#methods). Performance has not been measured.
+See the [Core profile results](../README.md#methods) and [COW and Journal tables](../results/variants.md) for counts, scores and performance measurements. COW and Journal add their own format, recovery and workload checks. Their performance measurements are diagnostic.
 
 ## Development feedback
 

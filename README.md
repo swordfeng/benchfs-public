@@ -1,6 +1,6 @@
 # BenchFS: Can AI build a reliable filesystem on its own?
 
-[中文](README.zh-CN.md) · [Results](#results) · [Methods](#methods) · [Experimental setup](#setup)
+[中文](README.zh-CN.md) · [Core results](#results) · [COW and Journal](#variants) · [Methods](#methods) · [Experimental setup](#setup)
 
 Saving a file looks simple. Behind that operation, a filesystem must find free space, write the data, update its metadata, and make sure the file is still intact the next time it is opened. Concurrent access, a nearly full disk, and an unexpected interruption make the job harder.
 
@@ -51,6 +51,22 @@ Reference is a calibration implementation. Its scores and report are listed belo
 Current rule: `core-overall-v3-zero-fill`, a direct weighted sum with logarithmic performance scores against a fixed ext4/XFS/Btrfs production target. [Scores and calibration identity](results/overall-score-v3.json) retain the v2 scores.
 <!-- core-results:end -->
 
+<a id="variants"></a>
+
+### COW and Journal
+
+COW adds snapshots, cloning and space reclamation. Journal adds a write-ahead log for crash recovery. Each column compares three independent implementations on a 100-point scale using automated measurements only. These diagnostic scores use Hyper-V performance data and are separate from the Core ranking.
+
+<!-- variant-results:begin -->
+| Model | Coding agent | COW / 100 | Journal / 100 |
+|---|---|---:|---:|
+| Fable 5.2 | Claude Code | **94.01** | **94.62** |
+| GPT-6.3 Astra | Pi | **92.98** | **93.42** |
+| GPT-6.2 Astra | Pi | **91.07** | **93.13** |
+<!-- variant-results:end -->
+
+[Dimension scores, test counts and setup](results/variants.md) · [Scoring method](docs/scoring.md#variants) · [JSON](results/variant-automatic-v1.json)
+
 <a id="methods"></a>
 
 ## How we test
@@ -67,7 +83,7 @@ Independent tests and aggregate scores
 
 The agent implements the filesystem's storage and operation logic. A fixed FUSE adapter connects Linux file operations to that implementation. Development feedback tests are available to the agent; the full evaluation runs after submission, without sending results back into development.
 
-The tables below follow the overall score order. “Passed / applicable” counts tests that met their expectations, including expected failures. N/A tests are excluded and timeouts count as failures. File operations, robustness, and full crash test scores weight categories equally and can differ from pass rates. Other scores use their own rules. See [scoring](docs/scoring.md) for details.
+The tables below follow the Core overall score order. “Passed / applicable” counts tests that met their expectations, including expected failures. N/A tests are excluded and timeouts count as failures. File operations, robustness, and full crash test scores weight categories equally and can differ from pass rates. Other scores use their own rules. See [scoring](docs/scoring.md) for details.
 
 ### File operations
 
@@ -296,8 +312,9 @@ Pi and Claude Code differ in tool configuration and how task completion is deter
 
 ## Reports and resources
 
-Model names in the results link directly to full reports, including test statistics, development usage, and source size. Source size is descriptive and does not score implementation quality.
+Model names in the Core results link directly to full reports, including test statistics, development usage, and source size. Source size is descriptive and does not score implementation quality.
 
+- [COW and Journal results](results/variants.md) include the six implementations and their automated scores.
 - [Scoring](docs/scoring.md): how profile and overall scores are calculated.
 - [Environment](docs/environment.md): development and evaluation settings.
 - [Task overview](docs/benchmark.md): task scope and the materials supplied to agents.

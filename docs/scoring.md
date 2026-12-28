@@ -2,7 +2,21 @@
 
 [中文](scoring.zh-CN.md) · [Back to results](../README.md#results)
 
-BenchFS measures executable behavior, confirmed code-review defects, and maintainability. The overview shows the combined score and its individual dimensions.
+Core uses six dimensions, including code review. COW and Journal use five automated dimensions. Compare scores within a task and scoring version.
+
+<a id="variants"></a>
+
+## COW and Journal
+
+The [six diagnostic results](../results/variants.md) use `variant-automatic-v1`. All five inputs range from 0 to 100. The original automated components carry 80 points. Scaling their subtotal by 1.25 preserves their relative weights.
+
+```text
+score = (35 × C + 20 × R + 10 × W + 10 × P + 5 × M) / 80
+```
+
+Correctness (C) combines file operations and format conformance. Robustness (R) combines stress tests and crash recovery. Application tasks (W) include integrity after reopening. Each variant uses its own format and recovery checks. Related observations share a capability’s weight. Performance (P) averages the CPU and NVMe profiles. Maintainability (M) uses static analysis tools.
+
+AI review contributes no points. All five measurements are required, and a measured zero is retained. Only the displayed numbers are rounded. Hyper-V performance measurements keep their diagnostic status. The [aggregate JSON](../results/variant-automatic-v1.json) records the inputs at full precision.
 
 ## Pass rates and profile scores
 
@@ -17,7 +31,7 @@ Semantic tests, pjdfstest, xfstests, robustness, crash consistency, and applicat
 
 **The format profile uses its native conformance score.** Its check pass rate is supplementary and does not replace that score. Build and SDK smoke checks are unscored.
 
-## Overall score
+## Core overall score
 
 The current rule is `core-overall-v3-zero-fill`, revision `2026-10-04-r3`. Each dimension is scored on its own justified scale, then combined directly:
 

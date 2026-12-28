@@ -34,6 +34,8 @@ model × agent harness × benchmark version × variant × track
 
 不同 Variant 分开报告。高级 Variant 不能通过缺少 Core 能力获得成绩。
 
+参见 [Core 成绩](../README.zh-CN.md#results)和 [COW 与 Journal 诊断比较](../results/variants.zh-CN.md)。两处采用不同的[评分规则](scoring.zh-CN.md)。
+
 ## Track
 
 - **Independent Implementation：** 从相同的无功能 scaffold 和干净 context 开始。

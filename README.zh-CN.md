@@ -1,6 +1,6 @@
 # BenchFS：AI 能独立写出一个可靠的文件系统吗？
 
-[English](README.md) · [评测结果](#results) · [测试方法](#methods) · [实验设置](#setup)
+[English](README.md) · [Core 成绩](#results) · [COW 与 Journal](#variants) · [测试方法](#methods) · [实验设置](#setup)
 
 把一个文件存进电脑，看起来只是一次点击。文件系统却要在背后完成一连串工作：找到可用空间，写入数据，更新目录，并确保下一次打开时，文件仍然完好。多个程序同时读写、磁盘接近写满、运行突然中断，都会让这件事变得更复杂。
 
@@ -51,6 +51,22 @@ Reference 为参考实现，成绩和报告如下。
 当前采用 `core-overall-v3-zero-fill`：六轴直接加权，性能相对 ext4/XFS/Btrfs 固定组合的生产目标使用对数尺度。[新旧分数与校准身份](results/overall-score-v3.json)保留 v2 分数。
 <!-- core-results:end -->
 
+<a id="variants"></a>
+
+### COW 与 Journal
+
+COW 增加快照、文件克隆和空间回收。Journal 通过预写日志实现崩溃恢复。每列比较三份独立实现，满分 100 分，只采用自动测量结果。性能数据来自 Hyper-V 诊断测量，这些成绩与 Core 排名分开报告。
+
+<!-- variant-results:begin -->
+| 模型 | 编程工具 | COW / 100 | Journal / 100 |
+|---|---|---:|---:|
+| Fable 5.2 | Claude Code | **94.01** | **94.62** |
+| GPT-6.3 Astra | Pi | **92.98** | **93.42** |
+| GPT-6.2 Astra | Pi | **91.07** | **93.13** |
+<!-- variant-results:end -->
+
+[分项成绩、测试计数与实验设置](results/variants.zh-CN.md) · [评分方法](docs/scoring.zh-CN.md#variants) · [JSON](results/variant-automatic-v1.json)
+
 <a id="methods"></a>
 
 ## 如何评测
@@ -67,7 +83,7 @@ Agent 自主开发、测试和调试
 
 Agent 负责实现文件系统的存储和操作逻辑；固定的 FUSE adapter 将 Linux 文件操作转交给实现。开发期间，agent 可以使用提供的反馈测试。完整评测在提交之后进行，agent 不会根据评测结果继续修改实现。
 
-下表均沿用总表顺序。“通过 / 适用”表示满足测试要求的项目数与参与统计的项目数，包含符合预期的失败；不适用项不计入分母，超时计失败。文件操作、稳健性和完整崩溃测试分按类别等权，可能与通过率不同。其他得分使用各自规则。[完整评分说明](docs/scoring.zh-CN.md)
+下表均沿用 Core 总表顺序。“通过 / 适用”表示满足测试要求的项目数与参与统计的项目数，包含符合预期的失败；不适用项不计入分母，超时计失败。文件操作、稳健性和完整崩溃测试分按类别等权，可能与通过率不同。其他得分使用各自规则。[完整评分说明](docs/scoring.zh-CN.md)
 
 ### 文件操作
 
@@ -296,8 +312,9 @@ Pi 与 Claude Code 的工具配置和任务结束判断有所不同，成绩中�
 
 ## 详细报告与资料
 
-成绩表中的模型名称直接链接完整报告，包含测试统计、开发过程的用量和源码规模。源码规模仅作描述，不作为实现质量评分。
+Core 成绩表中的模型名称直接链接完整报告，包含测试统计、开发过程的用量和源码规模。源码规模仅作描述，不作为实现质量评分。
 
+- [COW 与 Journal 评测结果](results/variants.zh-CN.md)列出六份实现的自动评分和测量条件。
 - [评分方法](docs/scoring.zh-CN.md)：分项成绩与总分的计算方式。
 - [实验环境](docs/environment.zh-CN.md)：开发与测试配置。
 - [任务与功能](docs/benchmark.zh-CN.md)：任务范围和提供给 agent 的材料。

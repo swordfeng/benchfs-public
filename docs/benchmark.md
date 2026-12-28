@@ -34,6 +34,8 @@ Changing any tuple member creates a different result. Provider name, exact model
 
 Variants are reported separately. A higher variant does not receive credit for omitting Core capabilities.
 
+See the [Core results](../README.md#results) and the [COW and Journal diagnostic comparison](../results/variants.md). Each uses its own [scoring rule](scoring.md).
+
 ## Tracks
 
 - **Independent Implementation:** starts from the same non-functional scaffold and clean context.

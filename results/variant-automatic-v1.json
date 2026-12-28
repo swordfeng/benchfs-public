@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "rule": "variant-automatic-v1",
+  "status": "diagnostic",
+  "eligible": false,
+  "official_total": null,
+  "runs_per_implementation": 1,
+  "performance_backend": "Hyper-V",
+  "weights": {
+    "C": 0.4375,
+    "R": 0.25,
+    "W": 0.125,
+    "P": 0.125,
+    "M": 0.0625
+  },
+  "rows": [
+    {
+      "variant": "COW",
+      "model": "claude-fable-5-2",
+      "score": 94.0141224128726,
+      "dimensions": {
+        "C": 99.09595959595958,
+        "R": 97.00534759358288,
+        "W": 100,
+        "P": 63.01880648233743,
+        "M": 96.49523809523811
+      },
+      "spec": {
+        "passed": 44,
+        "applicable": 44,
+        "score": 100
+      },
+      "pjdfstest": {
+        "passed": 168,
+        "applicable": 169,
+        "score": 99.25925925925925
+      },
+      "xfstests": {
+        "passed": 193,
+        "applicable": 194,
+        "score": 95.45454545454545
+      },
+      "format": 100,
+      "robustness": {
+        "passed": 44,
+        "applicable": 47,
+        "score": 95.45454545454545
+      },
+      "crash": {
+        "passed": 45,
+        "applicable": 49,
+        "score": 98.03921568627452
+      },
+      "perf_cpu": 63.351706090417764,
+      "perf_nvme": 62.6859068742571
+    },
+    {
+      "variant": "COW",
+      "model": "gpt-6.3-astra",
+      "score": 92.98304134977192,
+      "dimensions": {
+        "C": 98.20019157088122,
+        "R": 98.82352941176471,
+        "W": 100,
+        "P": 57.529006347185685,
+        "M": 89.97519025875191
+      },
+      "spec": {
+        "passed": 44,
+        "applicable": 44,
+        "score": 100
+      },
+      "pjdfstest": {
+        "passed": 168,
+        "applicable": 169,
+        "score": 99.25925925925925
+      },
+      "xfstests": {
+        "passed": 188,
+        "applicable": 194,
+        "score": 89.48275862068965
+      },
+      "format": 100,
+      "robustness": {
+        "passed": 47,
+        "applicable": 47,
+        "score": 100
+      },
+      "crash": {
+        "passed": 45,
+        "applicable": 49,
+        "score": 98.03921568627452
+      },
+      "perf_cpu": 57.07570733401718,
+      "perf_nvme": 57.98230536035419
+    },
+    {
+      "variant": "COW",
+      "model": "gpt-6.2-astra",
+      "score": 91.06889775107337,
+      "dimensions": {
+        "C": 98.26837338906304,
+        "R": 100,
+        "W": 87.5,
+        "P": 53.78451940495132,
+        "M": 86.65471148382991
+      },
+      "spec": {
+        "passed": 44,
+        "applicable": 44,
+        "score": 100
+      },
+      "pjdfstest": {
+        "passed": 168,
+        "applicable": 169,
+        "score": 99.25925925925925
+      },
+      "xfstests": {
+        "passed": 189,
+        "applicable": 194,
+        "score": 89.93730407523512
+      },
+      "format": 100,
+      "robustness": {
+        "passed": 47,
+        "applicable": 47,
+        "score": 100
+      },
+      "crash": {
+        "passed": 49,
+        "applicable": 49,
+        "score": 100
+      },
+      "perf_cpu": 54.36510699160513,
+      "perf_nvme": 53.203931818297505
+    },
+    {
+      "variant": "Journal",
+      "model": "claude-fable-5-2",
+      "score": 94.61673590845676,
+      "dimensions": {
+        "C": 98.03983714697999,
+        "R": 100,
+        "W": 100,
+        "P": 64.44747312623997,
+        "M": 98.69396825396825
+      },
+      "spec": {
+        "passed": 44,
+        "applicable": 44,
+        "score": 98.9795918367347
+      },
+      "pjdfstest": {
+        "passed": 168,
+        "applicable": 169,
+        "score": 99.25925925925925
+      },
+      "xfstests": {
+        "passed": 191,
+        "applicable": 194,
+        "score": 90.45454545454544
+      },
+      "format": 100,
+      "robustness": {
+        "passed": 47,
+        "applicable": 47,
+        "score": 100
+      },
+      "crash": {
+        "passed": 46,
+        "applicable": 46,
+        "score": 100
+      },
+      "perf_cpu": 65.50914769211408,
+      "perf_nvme": 63.38579856036587
+    },
+    {
+      "variant": "Journal",
+      "model": "gpt-6.3-astra",
+      "score": 93.42121643446387,
+      "dimensions": {
+        "C": 98.27777777777777,
+        "R": 100,
+        "W": 100,
+        "P": 58.320591155405744,
+        "M": 90.15383619616628
+      },
+      "spec": {
+        "passed": 44,
+        "applicable": 44,
+        "score": 100
+      },
+      "pjdfstest": {
+        "passed": 168,
+        "applicable": 169,
+        "score": 99.25925925925925
+      },
+      "xfstests": {
+        "passed": 190,
+        "applicable": 194,
+        "score": 90
+      },
+      "format": 100,
+      "robustness": {
+        "passed": 47,
+        "applicable": 47,
+        "score": 100
+      },
+      "crash": {
+        "passed": 46,
+        "applicable": 46,
+        "score": 100
+      },
+      "perf_cpu": 59.047332185936625,
+      "perf_nvme": 57.59385012487486
+    },
+    {
+      "variant": "Journal",
+      "model": "gpt-6.2-astra",
+      "score": 93.12753328500328,
+      "dimensions": {
+        "C": 98.54937304075234,
+        "R": 100,
+        "W": 100,
+        "P": 55.69252643901231,
+        "M": 88.80986839676135
+      },
+      "spec": {
+        "passed": 44,
+        "applicable": 44,
+        "score": 100
+      },
+      "pjdfstest": {
+        "passed": 169,
+        "applicable": 169,
+        "score": 100
+      },
+      "xfstests": {
+        "passed": 189,
+        "applicable": 194,
+        "score": 90.32915360501566
+      },
+      "format": 100,
+      "robustness": {
+        "passed": 47,
+        "applicable": 47,
+        "score": 100
+      },
+      "crash": {
+        "passed": 46,
+        "applicable": 46,
+        "score": 100
+      },
+      "perf_cpu": 56.834258589386366,
+      "perf_nvme": 54.55079428863826
+    }
+  ]
+}

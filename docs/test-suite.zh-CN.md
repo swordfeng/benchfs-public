@@ -15,7 +15,7 @@ BenchFS 将专项检查、上游文件系统测试和应用测试结合起来。
 | 真实应用 | 任务完成、数据正确性及重新打开后的行为 | 类别平均 |
 | SDK smoke | 构建与基本检查 | 不计分 |
 
-适用项数、通过率和得分取自各实现的实际测试记录，见[分项结果](../README.zh-CN.md#methods)。性能尚未测量。
+测试计数、分数与性能测量见 [Core 分项结果](../README.zh-CN.md#methods)和 [COW 与 Journal 成绩表](../results/variants.zh-CN.md)。COW 与 Journal 分别增加了各自的磁盘格式、恢复和工作负载检查，两者的性能测量用于诊断比较。
 
 ## 开发反馈
 
