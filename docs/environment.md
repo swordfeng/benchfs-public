@@ -8,7 +8,7 @@ Models develop in Linux VMs. Submitted source is rebuilt in separate evaluation 
 
 ## COW and Journal
 
-The [variant report](../results/variants.md) identifies the model, coding agent version and context window for this cohort. The twelve performance profiles ran serially in Hyper-V. Each VM assigned four vCPUs to the implementation and one to the controller, with 32 GiB RAM for the CPU profile and 12 GiB for NVMe. The OS, test and scratch disks shared one NVMe device. The dedicated performance disk used a second NVMe device. These measurements are diagnostic.
+The [variant report](../results/variants.md) identifies the model, coding agent version and context window for this cohort. The 16 performance profiles ran serially in Hyper-V. Each VM assigned four vCPUs to the implementation and one to the controller, with 32 GiB RAM for the CPU profile and 12 GiB for NVMe. The OS, test and scratch disks shared one NVMe device. The dedicated performance disk used a second NVMe device. These measurements are diagnostic.
 
 ## Core development configuration
 

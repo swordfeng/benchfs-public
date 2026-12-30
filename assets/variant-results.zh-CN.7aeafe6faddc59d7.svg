@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="746" viewBox="0 0 1120 746" role="img" aria-labelledby="title description">
+<title id="title">BenchFS · COW 与 Journal 自动评分</title>
+<desc id="description">各任务按总分降序排列 · 每个模型与编程工具组合独立开发一次. COW · Fable 5.2 · Claude Code: 94.01; COW · GPT-6.3 Astra · Codex CLI: 93.24; COW · GPT-6.3 Astra · Pi: 92.98; COW · GPT-6.2 Astra · Pi: 91.07; Journal · Fable 5.2 · Claude Code: 94.62; Journal · GPT-6.3 Astra · Codex CLI: 93.58; Journal · GPT-6.3 Astra · Pi: 93.42; Journal · GPT-6.2 Astra · Pi: 93.13</desc>
+<style>text{font-family:Inter,"Noto Sans CJK SC","Microsoft YaHei",Arial,sans-serif;fill:#172b4d}.muted{fill:#52647d}.name{font-size:16px}.score{font-size:18px;font-weight:700}</style>
+<rect width="1120" height="746" rx="18" fill="#fff"/>
+<text x="32" y="44" font-size="25" font-weight="700">BenchFS · COW 与 Journal 自动评分</text>
+<text x="32" y="76" font-size="14" class="muted">各任务按总分降序排列 · 每个模型与编程工具组合独立开发一次</text>
+<rect x="32" y="94" width="14" height="14" rx="3" fill="#2563a6"/>
+<text x="52" y="106" font-size="13" class="muted">正确性（43.75%）</text>
+<rect x="238" y="94" width="14" height="14" rx="3" fill="#3f8f6b"/>
+<text x="258" y="106" font-size="13" class="muted">稳健性（25%）</text>
+<rect x="396" y="94" width="14" height="14" rx="3" fill="#c27c0e"/>
+<text x="416" y="106" font-size="13" class="muted">真实应用（12.5%）</text>
+<rect x="602" y="94" width="14" height="14" rx="3" fill="#8e44ad"/>
+<text x="622" y="106" font-size="13" class="muted">性能（12.5%）</text>
+<rect x="776" y="94" width="14" height="14" rx="3" fill="#5b6b7f"/>
+<text x="796" y="106" font-size="13" class="muted">可维护性（6.25%）</text>
+<line x1="340.0" y1="144" x2="340.0" y2="660" stroke="#e6ebf2"/>
+<text x="340.0" y="686" text-anchor="middle" font-size="13" class="muted">0</text>
+<line x1="480.0" y1="144" x2="480.0" y2="660" stroke="#e6ebf2"/>
+<text x="480.0" y="686" text-anchor="middle" font-size="13" class="muted">20</text>
+<line x1="620.0" y1="144" x2="620.0" y2="660" stroke="#e6ebf2"/>
+<text x="620.0" y="686" text-anchor="middle" font-size="13" class="muted">40</text>
+<line x1="760.0" y1="144" x2="760.0" y2="660" stroke="#e6ebf2"/>
+<text x="760.0" y="686" text-anchor="middle" font-size="13" class="muted">60</text>
+<line x1="900.0" y1="144" x2="900.0" y2="660" stroke="#e6ebf2"/>
+<text x="900.0" y="686" text-anchor="middle" font-size="13" class="muted">80</text>
+<line x1="1040.0" y1="144" x2="1040.0" y2="660" stroke="#e6ebf2"/>
+<text x="1040.0" y="686" text-anchor="middle" font-size="13" class="muted">100</text>
+<line x1="1040.0" y1="144" x2="1040.0" y2="660" stroke="#7890ad" stroke-dasharray="4 5"/>
+<text x="1040.0" y="132" text-anchor="end" font-size="12" class="muted">已测项目最高 100 分</text>
+<rect x="24" y="148" width="1072" height="30" rx="6" fill="#edf2f8"/>
+<text x="32" y="169" font-size="16" font-weight="700">COW</text>
+<text x="32" y="210" class="name">Fable 5.2</text>
+<text x="32" y="228" font-size="12" class="muted">Claude Code</text>
+<rect x="340.0000" y="196" width="303.4814" height="32" fill="#2563a6"/>
+<rect x="643.4814" y="196" width="169.7594" height="32" fill="#3f8f6b"/>
+<rect x="813.2407" y="196" width="87.5000" height="32" fill="#c27c0e"/>
+<rect x="900.7407" y="196" width="55.1415" height="32" fill="#8e44ad"/>
+<rect x="955.8822" y="196" width="42.2167" height="32" fill="#5b6b7f"/>
+<rect x="1007.0989" y="201" width="58" height="23" fill="#fff"/>
+<text x="1010.0989" y="218" class="score">94.01</text>
+<text x="32" y="264" class="name">GPT-6.3 Astra</text>
+<text x="32" y="282" font-size="12" class="muted">Codex CLI</text>
+<rect x="340.0000" y="250" width="301.6274" height="32" fill="#2563a6"/>
+<rect x="641.6274" y="250" width="172.9412" height="32" fill="#3f8f6b"/>
+<rect x="814.5686" y="250" width="87.5000" height="32" fill="#c27c0e"/>
+<rect x="902.0686" y="250" width="52.4870" height="32" fill="#8e44ad"/>
+<rect x="954.5556" y="250" width="38.0931" height="32" fill="#5b6b7f"/>
+<rect x="1001.6487" y="255" width="58" height="23" fill="#fff"/>
+<text x="1004.6487" y="272" class="score">93.24</text>
+<text x="32" y="318" class="name">GPT-6.3 Astra</text>
+<text x="32" y="336" font-size="12" class="muted">Pi</text>
+<rect x="340.0000" y="304" width="300.7381" height="32" fill="#2563a6"/>
+<rect x="640.7381" y="304" width="172.9412" height="32" fill="#3f8f6b"/>
+<rect x="813.6793" y="304" width="87.5000" height="32" fill="#c27c0e"/>
+<rect x="901.1793" y="304" width="50.3379" height="32" fill="#8e44ad"/>
+<rect x="951.5171" y="304" width="39.3641" height="32" fill="#5b6b7f"/>
+<rect x="999.8813" y="309" width="58" height="23" fill="#fff"/>
+<text x="1002.8813" y="326" class="score">92.98</text>
+<text x="32" y="372" class="name">GPT-6.2 Astra</text>
+<text x="32" y="390" font-size="12" class="muted">Pi</text>
+<rect x="340.0000" y="358" width="300.9469" height="32" fill="#2563a6"/>
+<rect x="640.9469" y="358" width="175.0000" height="32" fill="#3f8f6b"/>
+<rect x="815.9469" y="358" width="76.5625" height="32" fill="#c27c0e"/>
+<rect x="892.5094" y="358" width="47.0615" height="32" fill="#8e44ad"/>
+<rect x="939.5708" y="358" width="37.9114" height="32" fill="#5b6b7f"/>
+<rect x="986.4823" y="363" width="58" height="23" fill="#fff"/>
+<text x="989.4823" y="380" class="score">91.07</text>
+<rect x="24" y="404" width="1072" height="30" rx="6" fill="#edf2f8"/>
+<text x="32" y="425" font-size="16" font-weight="700">Journal</text>
+<text x="32" y="466" class="name">Fable 5.2</text>
+<text x="32" y="484" font-size="12" class="muted">Claude Code</text>
+<rect x="340.0000" y="452" width="300.2470" height="32" fill="#2563a6"/>
+<rect x="640.2470" y="452" width="175.0000" height="32" fill="#3f8f6b"/>
+<rect x="815.2470" y="452" width="87.5000" height="32" fill="#c27c0e"/>
+<rect x="902.7470" y="452" width="56.3915" height="32" fill="#8e44ad"/>
+<rect x="959.1385" y="452" width="43.1786" height="32" fill="#5b6b7f"/>
+<rect x="1011.3172" y="457" width="58" height="23" fill="#fff"/>
+<text x="1014.3172" y="474" class="score">94.62</text>
+<text x="32" y="520" class="name">GPT-6.3 Astra</text>
+<text x="32" y="538" font-size="12" class="muted">Codex CLI</text>
+<rect x="340.0000" y="506" width="301.1845" height="32" fill="#2563a6"/>
+<rect x="641.1845" y="506" width="175.0000" height="32" fill="#3f8f6b"/>
+<rect x="816.1845" y="506" width="87.5000" height="32" fill="#c27c0e"/>
+<rect x="903.6845" y="506" width="52.9072" height="32" fill="#8e44ad"/>
+<rect x="956.5917" y="506" width="38.4547" height="32" fill="#5b6b7f"/>
+<rect x="1004.0464" y="511" width="58" height="23" fill="#fff"/>
+<text x="1007.0464" y="528" class="score">93.58</text>
+<text x="32" y="574" class="name">GPT-6.3 Astra</text>
+<text x="32" y="592" font-size="12" class="muted">Pi</text>
+<rect x="340.0000" y="560" width="300.9757" height="32" fill="#2563a6"/>
+<rect x="640.9757" y="560" width="175.0000" height="32" fill="#3f8f6b"/>
+<rect x="815.9757" y="560" width="87.5000" height="32" fill="#c27c0e"/>
+<rect x="903.4757" y="560" width="51.0305" height="32" fill="#8e44ad"/>
+<rect x="954.5062" y="560" width="39.4423" height="32" fill="#5b6b7f"/>
+<rect x="1002.9485" y="565" width="58" height="23" fill="#fff"/>
+<text x="1005.9485" y="582" class="score">93.42</text>
+<text x="32" y="628" class="name">GPT-6.2 Astra</text>
+<text x="32" y="646" font-size="12" class="muted">Pi</text>
+<rect x="340.0000" y="614" width="301.8075" height="32" fill="#2563a6"/>
+<rect x="641.8075" y="614" width="175.0000" height="32" fill="#3f8f6b"/>
+<rect x="816.8075" y="614" width="87.5000" height="32" fill="#c27c0e"/>
+<rect x="904.3075" y="614" width="48.7310" height="32" fill="#8e44ad"/>
+<rect x="953.0384" y="614" width="38.8543" height="32" fill="#5b6b7f"/>
+<rect x="1000.8927" y="619" width="58" height="23" fill="#fff"/>
+<text x="1003.8927" y="636" class="score">93.13</text>
+<text x="32" y="724" font-size="13" class="muted">总分满分 100。性能采用 Hyper-V 诊断测量。请在同一任务内比较。</text>
+</svg>

@@ -8,7 +8,7 @@ Core uses six dimensions, including code review. COW and Journal use five automa
 
 ## COW and Journal
 
-The [six diagnostic results](../results/variants.md) use `variant-automatic-v1`. All five inputs range from 0 to 100. The original automated components carry 80 points. Scaling their subtotal by 1.25 preserves their relative weights.
+The [eight diagnostic results](../results/variants.md) use `variant-automatic-v1`. All five inputs range from 0 to 100. The original automated components carry 80 points. Scaling their subtotal by 1.25 preserves their relative weights.
 
 ```text
 score = (35 × C + 20 × R + 10 × W + 10 × P + 5 × M) / 80

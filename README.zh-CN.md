@@ -55,12 +55,15 @@ Reference 为参考实现，成绩和报告如下。
 
 ### COW 与 Journal
 
-COW 增加快照、文件克隆和空间回收。Journal 通过预写日志实现崩溃恢复。每列比较三份独立实现，满分 100 分，只采用自动测量结果。性能数据来自 Hyper-V 诊断测量，这些成绩与 Core 排名分开报告。
+COW 增加快照、文件克隆和空间回收。Journal 通过预写日志实现崩溃恢复。每个任务比较四份实现，其中 GPT-6.3 Astra 分别使用 Codex CLI 和 Pi 独立开发。图中每种颜色代表一项自动测量对百分制总分的贡献。性能数据来自 Hyper-V 诊断测量，这些成绩与 Core 排名分开报告。
 
 <!-- variant-results:begin -->
+![COW 与 Journal 各实现的总分和五项加权得分](assets/variant-results.zh-CN.7aeafe6faddc59d7.svg)
+
 | 模型 | 编程工具 | COW / 100 | Journal / 100 |
 |---|---|---:|---:|
 | Fable 5.2 | Claude Code | **94.01** | **94.62** |
+| GPT-6.3 Astra | Codex CLI | **93.24** | **93.58** |
 | GPT-6.3 Astra | Pi | **92.98** | **93.42** |
 | GPT-6.2 Astra | Pi | **91.07** | **93.13** |
 <!-- variant-results:end -->
@@ -314,7 +317,7 @@ Pi 与 Claude Code 的工具配置和任务结束判断有所不同，成绩中�
 
 Core 成绩表中的模型名称直接链接完整报告，包含测试统计、开发过程的用量和源码规模。源码规模仅作描述，不作为实现质量评分。
 
-- [COW 与 Journal 评测结果](results/variants.zh-CN.md)列出六份实现的自动评分和测量条件。
+- [COW 与 Journal 评测结果](results/variants.zh-CN.md)列出八份实现的自动评分和测量条件。
 - [评分方法](docs/scoring.zh-CN.md)：分项成绩与总分的计算方式。
 - [实验环境](docs/environment.zh-CN.md)：开发与测试配置。
 - [任务与功能](docs/benchmark.zh-CN.md)：任务范围和提供给 agent 的材料。

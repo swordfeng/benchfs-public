@@ -8,7 +8,7 @@ Core 使用包含代码评审的六项评分。COW 与 Journal 使用五项自�
 
 ## COW 与 Journal
 
-[六份实现的诊断成绩](../results/variants.zh-CN.md)采用 `variant-automatic-v1`。五个输入均为百分制。原来的自动评分项目合计 80 分，将小计乘以 1.25，保留各项之间的相对权重。
+[八份实现的诊断成绩](../results/variants.zh-CN.md)采用 `variant-automatic-v1`。五个输入均为百分制。原来的自动评分项目合计 80 分，将小计乘以 1.25，保留各项之间的相对权重。
 
 ```text
 总分 = (35 × C + 20 × R + 10 × W + 10 × P + 5 × M) / 80

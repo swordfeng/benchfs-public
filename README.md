@@ -55,12 +55,15 @@ Current rule: `core-overall-v3-zero-fill`, a direct weighted sum with logarithmi
 
 ### COW and Journal
 
-COW adds snapshots, cloning and space reclamation. Journal adds a write-ahead log for crash recovery. Each column compares three independent implementations on a 100-point scale using automated measurements only. These diagnostic scores use Hyper-V performance data and are separate from the Core ranking.
+COW adds snapshots, cloning and space reclamation. Journal adds a write-ahead log for crash recovery. Each task compares four implementations, including separate GPT-6.3 Astra runs with Codex CLI and Pi. The bars show how five automated measurements contribute to each score out of 100. These diagnostic scores use Hyper-V performance data and are separate from the Core ranking.
 
 <!-- variant-results:begin -->
+![COW and Journal totals by model and coding agent, split into five weighted scores](assets/variant-results.a72624b4f58a79a2.svg)
+
 | Model | Coding agent | COW / 100 | Journal / 100 |
 |---|---|---:|---:|
 | Fable 5.2 | Claude Code | **94.01** | **94.62** |
+| GPT-6.3 Astra | Codex CLI | **93.24** | **93.58** |
 | GPT-6.3 Astra | Pi | **92.98** | **93.42** |
 | GPT-6.2 Astra | Pi | **91.07** | **93.13** |
 <!-- variant-results:end -->
@@ -314,7 +317,7 @@ Pi and Claude Code differ in tool configuration and how task completion is deter
 
 Model names in the Core results link directly to full reports, including test statistics, development usage, and source size. Source size is descriptive and does not score implementation quality.
 
-- [COW and Journal results](results/variants.md) include the six implementations and their automated scores.
+- [COW and Journal results](results/variants.md) include all eight implementations and their automated scores.
 - [Scoring](docs/scoring.md): how profile and overall scores are calculated.
 - [Environment](docs/environment.md): development and evaluation settings.
 - [Task overview](docs/benchmark.md): task scope and the materials supplied to agents.

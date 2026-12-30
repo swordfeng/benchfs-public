@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "rule": "variant-automatic-v1",
   "status": "diagnostic",
   "eligible": false,
@@ -17,6 +17,7 @@
     {
       "variant": "COW",
       "model": "claude-fable-5-2",
+      "agent": "claude-code",
       "score": 94.0141224128726,
       "dimensions": {
         "C": 99.09595959595958,
@@ -57,6 +58,48 @@
     {
       "variant": "COW",
       "model": "gpt-6.3-astra",
+      "agent": "codex-cli",
+      "score": 93.23552536549919,
+      "dimensions": {
+        "C": 98.49059561128527,
+        "R": 98.82352941176471,
+        "W": 100,
+        "P": 59.98513656654103,
+        "M": 87.06984578884935
+      },
+      "spec": {
+        "passed": 44,
+        "applicable": 44,
+        "score": 100
+      },
+      "pjdfstest": {
+        "passed": 169,
+        "applicable": 169,
+        "score": 100
+      },
+      "xfstests": {
+        "passed": 189,
+        "applicable": 194,
+        "score": 89.93730407523512
+      },
+      "format": 100,
+      "robustness": {
+        "passed": 47,
+        "applicable": 47,
+        "score": 100
+      },
+      "crash": {
+        "passed": 45,
+        "applicable": 49,
+        "score": 98.03921568627452
+      },
+      "perf_cpu": 60.187934981040904,
+      "perf_nvme": 59.78233815204116
+    },
+    {
+      "variant": "COW",
+      "model": "gpt-6.3-astra",
+      "agent": "pi",
       "score": 92.98304134977192,
       "dimensions": {
         "C": 98.20019157088122,
@@ -97,6 +140,7 @@
     {
       "variant": "COW",
       "model": "gpt-6.2-astra",
+      "agent": "pi",
       "score": 91.06889775107337,
       "dimensions": {
         "C": 98.26837338906304,
@@ -137,6 +181,7 @@
     {
       "variant": "Journal",
       "model": "claude-fable-5-2",
+      "agent": "claude-code",
       "score": 94.61673590845676,
       "dimensions": {
         "C": 98.03983714697999,
@@ -177,6 +222,48 @@
     {
       "variant": "Journal",
       "model": "gpt-6.3-astra",
+      "agent": "codex-cli",
+      "score": 93.57805366665744,
+      "dimensions": {
+        "C": 98.34595959595958,
+        "R": 100,
+        "W": 100,
+        "P": 60.46539340265142,
+        "M": 87.89635468949906
+      },
+      "spec": {
+        "passed": 44,
+        "applicable": 44,
+        "score": 100
+      },
+      "pjdfstest": {
+        "passed": 168,
+        "applicable": 169,
+        "score": 99.25925925925925
+      },
+      "xfstests": {
+        "passed": 191,
+        "applicable": 194,
+        "score": 90.45454545454544
+      },
+      "format": 100,
+      "robustness": {
+        "passed": 47,
+        "applicable": 47,
+        "score": 100
+      },
+      "crash": {
+        "passed": 46,
+        "applicable": 46,
+        "score": 100
+      },
+      "perf_cpu": 61.52488908238903,
+      "perf_nvme": 59.405897722913814
+    },
+    {
+      "variant": "Journal",
+      "model": "gpt-6.3-astra",
+      "agent": "pi",
       "score": 93.42121643446387,
       "dimensions": {
         "C": 98.27777777777777,
@@ -217,6 +304,7 @@
     {
       "variant": "Journal",
       "model": "gpt-6.2-astra",
+      "agent": "pi",
       "score": 93.12753328500328,
       "dimensions": {
         "C": 98.54937304075234,
